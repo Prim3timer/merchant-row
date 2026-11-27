@@ -66,11 +66,11 @@ const deletUser = asyncHandler(async (req, res) => {
   if (!id) {
     return res.status(400).json({ message: "user ID required" });
   }
-  const results = await WorkoutUserSchema.findByIdAndDelete(id).exec();
+  // const results = await WorkoutUserSchema.findByIdAndDelete(id).exec();
 
-  if (!results) {
-    return res.status(400).json({ message: "Item not found" });
-  }
+  // if (!results) {
+  //   return res.status(400).json({ message: "Item not found" });
+  // }
   // const result = await WorkoutUserSchema.deleteOne({ _id: id });
   // const reply = `${result.username} deleted`;
 });
