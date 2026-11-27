@@ -71,8 +71,8 @@ const deletUser = asyncHandler(async (req, res) => {
   if (!results) {
     return res.status(400).json({ message: "Item not found" });
   }
-  const result = await WorkoutUserSchema.deleteOne({ _id: id });
-  const reply = `${result.username} deleted`;
+  // const result = await WorkoutUserSchema.deleteOne({ _id: id });
+  // const reply = `${result.username} deleted`;
 });
 
 module.exports = {
